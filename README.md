@@ -150,8 +150,7 @@ All endpoints were tested using **Postman**, covering:
 
 ## Author
 
-**Your Name**
-[GitHub](https://github.com/your-username) • [LinkedIn](https://linkedin.com/in/your-profile)
+
 
 ## License
 
