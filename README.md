@@ -148,8 +148,7 @@ All endpoints were tested using **Postman**, covering:
 - Deploy to a cloud platform (Render/Heroku)
 - Add automated unit tests with Pytest
 
-## Author
-
+Yet in the development 
 
 
 ## License
