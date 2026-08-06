@@ -39,7 +39,7 @@ habit-tracker-api/
 │   └── extensions.py       # db, ma initialization
 │
 ├── instance/
-│   └── habits.db           # SQLite database (generated)
+│   └── habits.db           # SQLite database
 │
 ├── requirements.txt
 ├── run.py                  # Entry point
